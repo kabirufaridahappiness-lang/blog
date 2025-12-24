@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segeo UI", Tahoma, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    padding: 20px;
+    color: #333;
+}
+
+/* Header */
+header {
+    background: linear-gradient(135deg, #1c1c2b, #2e2e4d);
+    color: #f5f5dc;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+header h1 {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+}
+
+/* Sections */
+.create-post,
+.posts {
+    background: #fdfcf8;
+    padding: 22px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.create-post h2,
+.post h2 {
+    color: #1c1c2b;
+    margin-bottom: 15px;
+}
+
+/* Inputs */
+input, 
+textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 15px;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #c9a227;
+}
+
+/* Button */
+button {
+    padding: 12px 25px;
+    background: linear-gradient(135deg,#c9a227, #e0c15c);
+    color: #1c1c2b;
+    border: none;
+    cursor: pointer;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+button:hover{
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(201, 162, 39,0.6);
+}
+
+/* Blog Post */
+.post {
+    border-left: 5px solid #c9a227;
+    background: #ffffff;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.post h3 {
+    color: #203a43;
+    margin-bottom: 6px;
+}
+
+.post p {
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #f5f5dc;
+    font-size: 14px;
+}
+
